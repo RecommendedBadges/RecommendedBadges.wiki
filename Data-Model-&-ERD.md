@@ -5,4 +5,4 @@ The app uses a few of the custom objects included with the [Trail Tracker](https
 - **Recommended_Badge__c**: Serves as a junction between trailheadapp__Badge__c (which the Trail Tracker app populates with all Trailhead badges) and Mix_Category__c.
 - **Recommended_Trail__c**: Serves as a junction between trailheadapp__Trail__c (which the Trail Tracker app populates with all Trailhead trails) and Mix_Category__c.
 
-<p align="center"><img src="https://github.com/learnbenlearn/RecommendedBadges/blob/main/RecommendedBadges_ERD.png"></p>
+<img src="https://github.com/learnbenlearn/RecommendedBadges/blob/main/RecommendedBadges_ERD.png">
