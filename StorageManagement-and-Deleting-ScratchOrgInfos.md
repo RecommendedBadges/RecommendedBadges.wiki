@@ -11,14 +11,14 @@ try {
     orderedSObjects.add(Schema.describeSObjects(new List<String>{'ScratchOrgInfo'})[0]);
     sObjectsToClean.put(
         Schema.describeSObjects(new List<String>{'ScratchOrgInfo'})[0],
-        Database.query('SELECT Id FROM ScratchOrgInfo WHERE ExpirationDate < TODAY')
+        Database.query(SELECT Id FROM ScratchOrgInfo WHERE Status != \'Active\'')
     );
 } catch(NoAccessException e) {
     // ignore - better pattern than this?
 }
 ```
 
-This adds [ScratchOrgInfo](https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_scratchorginfo.htm) records describing expired scratch orgs to a collection of records that will be deleted. The normal way of retrieving the DescribeSObjectResult for an sObject (Schema.SObjectType._ObjectName_) causes issues when deploying to an org that isn't a Dev Hub (like a scratch org). Because the ScratchOrgInfo object doesn't exists in non-Dev Hubs, this method would reference a non-existent member variable of the Schema.SObjectType class - a compile-time error that prevents the code from deploying.
+This adds [ScratchOrgInfo](https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_scratchorginfo.htm) records describing expired/deleted scratch orgs to a collection of records that will be deleted. The normal way of retrieving the DescribeSObjectResult for an sObject (Schema.SObjectType._ObjectName_) causes issues when deploying to an org that isn't a Dev Hub (like a scratch org). Because the ScratchOrgInfo object doesn't exists in non-Dev Hubs, this method would reference a non-existent member variable of the Schema.SObjectType class - a compile-time error that prevents the code from deploying.
 
 To get around this, I debated between the try-catch approach shown above and using a conditional to check if the ScratchOrgInfo key was in the map returned by the [Schema.getGlobalDescribe()](https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apexref/apex_methods_system_schema.htm#apex_System_Schema_getGlobalDescribe) method. Because this method returns a map of all sObjects in the org, I had a hunch that it would be a much less efficient implementation (even if it looked more visually appealing).
 
