@@ -1,5 +1,3 @@
-## Released Package Versions
-
 <details><summary>DataModel</summary>
 
 | Package Version | Subscriber Package Version Id |
