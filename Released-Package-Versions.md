@@ -1,14 +1,9 @@
-<details><summary>DataModel</summary>
+<details><summary>Core</summary>
 
 | Package Version | Subscriber Package Version Id |
 | --------------- | ----------------------------- |
-| 1.0.0.1         | 04t8c0000010VTGAA2            |
-| 1.1.0.1         | 04t8c000001ItjBAAS            |
-| 1.2.0.1         | 04t8c000001ItjaAAC            |
-| 1.3.0.1         | 04t8c000001ItlCAAS            |
-| 1.4.0.1         | 04t8c000001ItmjAAC            |
-| 1.5.0.1         | 04t8c000001ItncAAC            |
-| 1.6.0.1         | 04t8c000001Itp4AAC            |
+| 1.7.0.1         | 04t8c000001ItzFAAS            |
+| 1.8.0.1         | 04t8c000001IueeAAC            |
 
 </details>
 
@@ -32,8 +27,16 @@
 | 1.4.0.1         | 04t8c000001ItmtAAC            |
 | 1.5.0.1         | 04t8c000001ItnmAAC            |
 | 1.6.0.1         | 04t8c000001ItpEAAS            |
+| 1.7.0.1         | 04t8c000001IueoAAC            |
 
 </details>
+
+<details><summary>LWCErrorHandler</summary>
+
+| Package Version | Subscriber Package Version Id |
+| --------------- | ----------------------------- |
+| 1.0.0.2         | 04t8c000001ItylAAC            |
+| 1.1.0.1         | 04t8c000001IueyAAC            |
 
 <details><summary>PrivateMixView</summary>
 
@@ -41,6 +44,8 @@
 | --------------- | ----------------------------- |
 | 1.1.0.1         | 04t8c000001Ito6AAC            |
 | 1.2.0.1         | 04t8c000001ItpdAAC            |
+| 1.3.0.1         | 04t8c000001Iu8OAAS            |
+| 1.4.0.1         | 04t8c000001IufIAAS            |
 
 </details>
 
@@ -53,8 +58,7 @@
 | 1.2.0.1         | 04t8c000001Ito1AAC            |
 | 1.3.0.1         | 04t8c000001ItpYAAS            |
 | 1.4.0.1         | 04t8c000001ItmtAAC            |
-| 1.5.0.1         | 04t8c000001ItnmAAC            |
-| 1.6.0.1         | 04t8c000001ItpEAAS            |
+| 1.5.0.1         | 04t8c000001IufDAAS            |
 
 </details>
 
@@ -64,6 +68,8 @@
 | --------------- | ----------------------------- |
 | 1.0.0.1         | 04t8c000000ZwKYAA0            |
 | 1.1.0.0         | 04t8c000001ItbWAAS            |
+| 1.2.0.1         | 04t8c000001Iu8YAAS            |
+| 1.3.0.1         | 04t8c000001IuetAAC            |
 
 </details>
 
@@ -76,6 +82,8 @@
 | 1.5.0.1         | 04t8c000001Itn3AAC            |
 | 1.6.0.1         | 04t8c000001ItnwAAC            |
 | 1.7.0.1         | 04t8c000001ItpOAAS            |
+| 1.8.0.1         | 04t8c000001ItzPAAS            |
+| 1.9.0.1         | 04t8c000001Iuf8AAC            |
 
 </details>
 
@@ -96,6 +104,7 @@
 | 1.11.0.1        | 04t8c000001ItmoAAC            |
 | 1.12.0.1        | 04t8c000001ItnhAAC            |
 | 1.13.0.1        | 04t8c000001Itp9AAC            |
+| 1.14.0.1        | 04t8c000001IuejAAC            |
 
 </details>
 
@@ -113,6 +122,8 @@
 | 1.7.0.1         | 04t8c000001ItmyAAC            |
 | 1.8.0.1         | 04t8c000001ItnrAAC            |
 | 1.9.0.1         | 04t8c000001ItpJAAS            |
+| 1.10.0.1        | 04t8c000001ItzUAAS            |
+| 1.11.0.1        | 04t8c000001Iuf3AAC            |
 
 </details>
 
@@ -123,5 +134,7 @@
 | 1.0.0.1         | 04t8c000000ZwKsAAK            |
 | 1.1.0.0         | 04t8c000001ItbqAAC            |
 | 1.2.0.1         | 04t8c000001ItpiAAC            |
+| 1.3.0.1         | 04t8c000001Iu9qAAC            |
+| 1.4.0.1         | 04t8c000001IufNAAS            | 
 
 </details>
