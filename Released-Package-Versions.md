@@ -38,6 +38,8 @@
 | 1.0.0.2         | 04t8c000001ItylAAC            |
 | 1.1.0.1         | 04t8c000001IueyAAC            |
 
+</details>
+
 <details><summary>PrivateMixView</summary>
 
 | Package Version | Subscriber Package Version Id |
