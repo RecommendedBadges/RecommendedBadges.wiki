@@ -59,7 +59,7 @@
 | 1.1.0.0         | 04t8c000001ItbgAAC            |
 | 1.2.0.1         | 04t8c000001Ito1AAC            |
 | 1.3.0.1         | 04t8c000001ItpYAAS            |
-| 1.4.0.1         | 04t8c000001ItmtAAC            |
+| 1.4.0.1         | 04t8c000001Iu9HAAS            |
 | 1.5.0.1         | 04t8c000001IufDAAS            |
 
 </details>
