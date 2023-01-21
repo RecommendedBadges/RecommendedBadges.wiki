@@ -137,6 +137,6 @@
 | 1.1.0.0         | 04t8c000001ItbqAAC            |
 | 1.2.0.1         | 04t8c000001ItpiAAC            |
 | 1.3.0.1         | 04t8c000001Iu9qAAC            |
-| 1.4.0.1         | 04t8c000001IufNAAS            | 
+| 1.5.0.1         | 04t8c000001IuiqAAC            | 
 
 </details>
