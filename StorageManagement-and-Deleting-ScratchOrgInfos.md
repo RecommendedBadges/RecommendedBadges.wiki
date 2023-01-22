@@ -4,7 +4,7 @@ When determining storage consumption, Salesforce achieves a rough estimate by co
 
 The StorageManagement package contains code to delete unneeded records of Trail Tracker's User Badge, Badge, Trail, Debug Log, and Trailmix objects on a daily basis.
 
-As the number of RecommendedBadges own records have increased, I've recently added the following code block to the StorageManagementServiceImplementation class:
+As the number of RecommendedBadges own records have increased, I've recently added the following code block to the [StorageManagementServiceImplementation class](https://github.com/learnbenlearn/RecommendedBadges/blob/main/StorageManagement/main/default/classes/StorageManagementServiceImplementation.cls):
 
 ```java
 try {
