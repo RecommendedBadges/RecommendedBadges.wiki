@@ -1,4 +1,4 @@
-<details><summary>Core</summary>
+<details><summary><h2>Core</h2></summary>
 
 | Package Version | Subscriber Package Version Id |
 | --------------- | ----------------------------- |
@@ -10,7 +10,7 @@
 
 </details>
 
-<details><summary>fflib</summary>
+<details><summary><h2>fflib</h2></summary>
 
 | Package Version | Subscriber Package Version Id |
 | --------------- | ----------------------------- |
@@ -20,7 +20,7 @@
 
 </details>
 
-<details><summary>LWCUtils</summary>
+<details><summary><h2>LWCUtils</h2></summary>
 
 | Package Version | Subscriber Package Version Id |
 | --------------- | ----------------------------- |
@@ -37,7 +37,7 @@
 
 </details>
 
-<details><summary>LWCErrorHandler</summary>
+<details><summary><h2>LWCErrorHandler</h2></summary>
 
 | Package Version | Subscriber Package Version Id |
 | --------------- | ----------------------------- |
@@ -47,7 +47,7 @@
 
 </details>
 
-<details><summary>PrivateMixView</summary>
+<details><summary><h2>PrivateMixView</h2></summary>
 
 | Package Version | Subscriber Package Version Id |
 | --------------- | ----------------------------- |
@@ -61,7 +61,7 @@
 
 </details>
 
-<details><summary>RecommendedBadgeMix</summary>
+<details><summary><h2>RecommendedBadgeMix</h2></summary>
 
 | Package Version | Subscriber Package Version Id |
 | --------------- | ----------------------------- |
@@ -77,7 +77,7 @@
 
 </details>
 
-<details><summary>SortCustomMetadata</summary>
+<details><summary><h2>SortCustomMetadata</h2></summary>
 
 | Package Version | Subscriber Package Version Id |
 | --------------- | ----------------------------- |
@@ -91,7 +91,7 @@
 
 </details>
 
-<details><summary>StorageManagement</summary>
+<details><summary><h2>StorageManagement</h2></summary>
 
 | Package Version | Subscriber Package Version Id |
 | --------------- | ----------------------------- |
@@ -108,7 +108,7 @@
 
 </details>
 
-<details><summary>TaskList</summary>
+<details><summary><h2>TaskList</h2></summary>
 
 | Package Version | Subscriber Package Version Id |
 | --------------- | ----------------------------- |
@@ -132,7 +132,7 @@
 
 </details>
 
-<details><summary>Triggers</summary>
+<details><summary><h2>Triggers</h2></summary>
 
 | Package Version | Subscriber Package Version Id |
 | --------------- | ----------------------------- |
@@ -154,7 +154,7 @@
 
 </details>
 
-<details><summary>UserInterface</summary>
+<details><summary><h2>UserInterface</h2></summary>
 
 | Package Version | Subscriber Package Version Id |
 | --------------- | ----------------------------- |
