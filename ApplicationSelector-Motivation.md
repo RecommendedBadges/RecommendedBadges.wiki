@@ -1,7 +1,0 @@
-The specification of fields that are included in every query by way of the `getSObjectFieldList()` method was one of my biggest reservations about the recommended implementation of the Selector pattern offered in the FFLib Apex Commons library. Many of the queries I write don't share a lot of (or any) common fields and I don't want to include unnecessary fields to avoid inching closer to Apex heap size limits and to avoid sending unnecessary data to client components when a wrapper class isn't used.
-
-Using the `selectField()` method from the `fflib_QueryFactory` class resolves these problems, but it may result in duplicate code written referencing the same fields that are shared among some - but not all queries - or take away one of the benefits of using a strongly-typed query builder when referencing parent fields (referential integrity ensured by the platform).
-
-The `getSObjectFieldSetList()` method can be used. But by itself, this only offers all or none behavior for field sets - a query will include all field sets hardcoded in the Selector class.
-
-To use the benefits of the `fflib_SObjectSelector` class (and the Selector pattern more broadly) while alleviating these concerns, I created this class to allow the inclusion of zero, one, or many field sets in a generated query.
