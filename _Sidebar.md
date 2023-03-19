@@ -9,6 +9,8 @@
 
 [Data Model & ERD](https://github.com/RecommendedBadges/RecommendedBadges/wiki/Data-Model-&-ERD)
 
+[FFLib Migration](https://github.com/RecommendedBadges/RecommendedBadges/wiki/FFLib-Migration)
+
 <details>
     <summary>
         <a href="https://github.com/RecommendedBadges/RecommendedBadges/wiki/Released-Package-Versions">Released Package Versions</a>
