@@ -31,6 +31,6 @@
 
 </details>
 
-[StorageManagement & Deleting ScratchOrgInfos](https://github.com/RecommendedBadges/RecommendedBadges/wiki/StorageManagement-&-Deleting-ScratchOrgInfos)
+[StorageManagement](https://github.com/RecommendedBadges/RecommendedBadges/wiki/StorageManagement)
 
 [Unlocked Package Dependency Diagram](https://github.com/RecommendedBadges/RecommendedBadges/wiki/Unlocked-Package-Dependency-Diagram)
