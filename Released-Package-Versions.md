@@ -8,6 +8,7 @@
 | 1.11.0.1        | 04t8c000001IvOSAA0            |
 | 1.14.0.1        | 04t8c000001IvcjAAC            |
 | 1.20.0.1        | 04t8c000001IvpPAAS            |
+| 1.21.0.1        | 04t8c000000qYO7AAM            |
 
 </details>
 
@@ -19,6 +20,18 @@
 | 1.1.0.0         | 04t8c000001ItbbAAC            |
 | 1.6.0.0         | 04t8c000001IvcFAAS            |
 | 1.9.0.0         | 04t8c000001IvmGAAS            |
+| 1.10.0.0        | 04t8c000000qYNsAAM            |
+
+</details>
+
+<details><summary><h2>LWCErrorHandler</h2></summary>
+
+| Package Version | Subscriber Package Version Id |
+| --------------- | ----------------------------- |
+| 1.0.0.2         | 04t8c000001ItylAAC            |
+| 1.1.0.1         | 04t8c000001IueyAAC            |
+| 1.5.0.1         | 04t8c000001IvcKAAS            |
+| 1.6.0.1         | 04t8c000000qYNxAAM            |
 
 </details>
 
@@ -37,16 +50,7 @@
 | 1.11.0.1        | 04t8c000001IvOXAA0            |
 | 1.16.0.1        | 04t8c000001IvcAAAS            |
 | 1.20.0.1        | 04t8c000001IvmBAAS            |
-
-</details>
-
-<details><summary><h2>LWCErrorHandler</h2></summary>
-
-| Package Version | Subscriber Package Version Id |
-| --------------- | ----------------------------- |
-| 1.0.0.2         | 04t8c000001ItylAAC            |
-| 1.1.0.1         | 04t8c000001IueyAAC            |
-| 1.5.0.1         | 04t8c000001IvcKAAS            |
+| 1.22.0.1        | 04t8c000000qYNnAAM            |
 
 </details>
 
@@ -62,6 +66,7 @@
 | 1.8.0.1         | 04t8c000001IvP6AAK            |
 | 1.9.0.1         | 04t8c000001IvdwAAC            |
 | 1.10.0.1        | 04t8c000001IvpyAAC            |
+| 1.11.0.1        | 04t8c000000qYOgAAM            |
 
 </details>
 
@@ -79,8 +84,16 @@
 | 1.9.0.1         | 04t8c000001IvPfAAK            |
 | 1.10.0.1        | 04t8c000001IvdrAAC            |
 | 1.11.0.1        | 04t8c000001IvpoAAC            |
+| 1.13.0.1        | 04t8c000000qYObAAM            |
 
 </details>
+
+<details><summary><h2>SFXOrgSubscriber</h2></summary>
+
+| Package Version | Subscriber Package Version Id |
+| --------------- | ----------------------------- |
+| 1.0.0.1         | 04t8c000001IvruAAC            |
+| 1.1.0.1         | 04t8c000000qYO2AAM            |
 
 <details><summary><h2>SortCustomMetadata</h2></summary>
 
@@ -112,6 +125,7 @@
 | 1.11.0.1        | 04t8c000001IvOrAAK            |
 | 1.12.0.1        | 04t8c000001IvdcAAC            |
 | 1.14.0.1        | 04t8c000001IvqDAAS            |
+| 1.15.0.1        | 04t8c000000qYOMAA2            |
 
 </details>
 
@@ -137,6 +151,7 @@
 | 1.16.0.1        | 04t8c000001IvOcAAK            |
 | 1.17.0.1        | 04t8c000001IvdIAAS            |
 | 1.19.0.1        | 04t8c000001IvpZAAS            |
+| 1.20.0.1        | 04t8c000000qYOCAA2            |
 
 </details>
 
@@ -160,6 +175,7 @@
 | 1.13.0.1        | 04t8c000001IvOhAAK            |
 | 1.14.0.1        | 04t8c000001IvdNAAS            |
 | 1.16.0.1        | 04t8c000001IvpUAAS            |
+| 1.17.0.1        | 04t8c000000qYOHAA2            |
 
 </details>
 
@@ -176,5 +192,6 @@
 | 1.7.0.1         | 04t8c000001IvPkAAK            |
 | 1.8.0.1         | 04t8c000001Ive1AAC            |
 | 1.10.0.1        | 04t8c000001IvqIAAS            |
+| 1.11.0.1        | 04t8c000000qYOlAAM            |
 
 </details>
