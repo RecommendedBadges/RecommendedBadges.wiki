@@ -20,6 +20,6 @@ From diagramming/planning, I've identified the necessary custom code in the flow
 
 ![Create (Recommended Badge_Recommended Trail)](https://user-images.githubusercontent.com/38740610/227037929-6776455c-ebf1-4d40-9c36-72085b5fda15.png)
 
-![Update (Trailhead Sync)](https://user-images.githubusercontent.com/38740610/227037948-7781771c-dcd3-432c-871e-062dd890d94d.png)
+![Update (Trailhead Sync)](https://github.com/RecommendedBadges/RecommendedBadges/assets/38740610/d25d1273-a472-4c5b-a06e-916900d9c858)
 
 I think this is going to be a fairly heavy lift and I'll definitely have to develop some new skills for it, but overall I think it will be a good change because (a) I'll finally stop kicking the can down the road on this, (b) I'm planning to implement a trigger handler framework as part of this and it will be good to become more knowledgeable about those, and (c) this will be a fair amount of net new code to use as a base for playing around with the [ApexDox VS Code extension](https://marketplace.visualstudio.com/items?itemName=PeterWeinberg.apexdox-vs-code).
