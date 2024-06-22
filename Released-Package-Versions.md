@@ -10,6 +10,7 @@
 | 1.20.0.1        | 04t8c000001IvpPAAS            |
 | 1.21.0.1        | 04t8c000000qYO7AAM            |
 | 1.22.0.1        | 04t8c000000vG2ZAAU            |
+| 2.1.0.1         | 04t8c000000vG6qAAE            |
 
 </details>
 
@@ -33,6 +34,7 @@
 | 1.1.0.1         | 04t8c000001IueyAAC            |
 | 1.5.0.1         | 04t8c000001IvcKAAS            |
 | 1.6.0.1         | 04t8c000000qYNxAAM            |
+| 1.7.0.1         | 04t8c000000vG2UAAU            |
 
 </details>
 
@@ -70,6 +72,7 @@
 | 1.10.0.1        | 04t8c000001IvpyAAC            |
 | 1.11.0.1        | 04t8c000000qYOgAAM            |
 | 1.12.0.1        | 04t8c000000vG33AAE            |
+| 1.13.0.1        | 04t8c000000vG7KAAU            |
 
 </details>
 
@@ -90,15 +93,9 @@
 | 1.13.0.1        | 04t8c000000qYObAAM            |
 | 1.15.0.1        | 04t8c000000vG3DAAU            |
 | 1.16.0.1        | 04t8c000000vG3NAAU            |
+| 1.17.0.1        | 04t8c000000vG7UAAU            | 
 
 </details>
-
-<details><summary><h2>SFXOrgSubscriber</h2></summary>
-
-| Package Version | Subscriber Package Version Id |
-| --------------- | ----------------------------- |
-| 1.0.0.1         | 04t8c000001IvruAAC            |
-| 1.1.0.1         | 04t8c000000qYO2AAM            |
 
 <details><summary><h2>SortCustomMetadata</h2></summary>
 
@@ -114,6 +111,7 @@
 | 1.7.0.1         | 04t8c000001IvpjAAC            |
 | 1.8.0.1         | 04t8c000000qYORAA2            |
 | 1.9.0.1         | 04t8c000000vG2tAAE            |
+| 1.10.0.1        | 04t8c000000vG7FAAU            |
 
 </details>
 
@@ -134,33 +132,7 @@
 | 1.14.0.1        | 04t8c000001IvqDAAS            |
 | 1.15.0.1        | 04t8c000000qYOMAA2            |
 | 1.16.0.1        | 04t8c000000vG2oAAE            |
-
-</details>
-
-<details><summary><h2>TaskList</h2></summary>
-
-| Package Version | Subscriber Package Version Id |
-| --------------- | ----------------------------- |
-| 1.1.0.0         | 04t8c000001ItZLAA0            |
-| 1.2.0.0         | 04t8c000001ItZQAA0            |
-| 1.3.0.0         | 04t8c000001ItZVAA0            |
-| 1.4.0.0         | 04t8c000001ItZaAAK            |
-| 1.5.0.0         | 04t8c000001ItZfAAK            |
-| 1.6.0.0         | 04t8c000001ItZgAAK            |
-| 1.7.0.0         | 04t8c000001ItbHAAS            |
-| 1.8.0.1         | 04t8c000001ItjGAAS            |
-| 1.9.0.1         | 04t8c000001ItjfAAC            |
-| 1.10.0.1        | 04t8c000001ItlHAAS            |
-| 1.11.0.1        | 04t8c000001ItmoAAC            |
-| 1.12.0.1        | 04t8c000001ItnhAAC            |
-| 1.13.0.1        | 04t8c000001Itp9AAC            |
-| 1.14.0.1        | 04t8c000001IuejAAC            |
-| 1.15.0.1        | 04t8c000001Iv9qAAC            |
-| 1.16.0.1        | 04t8c000001IvOcAAK            |
-| 1.17.0.1        | 04t8c000001IvdIAAS            |
-| 1.19.0.1        | 04t8c000001IvpZAAS            |
-| 1.20.0.1        | 04t8c000000qYOCAA2            |
-| 1.21.0.1        | 04t8c000000vG2eAAE            |
+| 1.17.0.2        | 04t8c000000vG7AAAU            |
 
 </details>
 
@@ -186,6 +158,7 @@
 | 1.16.0.1        | 04t8c000001IvpUAAS            |
 | 1.17.0.1        | 04t8c000000qYOHAA2            |
 | 1.18.0.1        | 04t8c000000vG2jAAE            |
+| 2.0.0.1         | 04t8c000000vG70AAE            |
 
 </details>
 
@@ -206,5 +179,6 @@
 | 1.12.0.1        | 04t8c000000vG38AAE            |
 | 1.13.0.1        | 04t8c000000vG3IAAU            |
 | 1.14.0.1        | 04t8c000000vG3SAAU            |
+| 1.15.0.3        | 04t8c000000vG7jAAE            |
 
 </details>
