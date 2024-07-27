@@ -13,6 +13,8 @@
 | 2.10.0.1        | 04t8c000000vGboAAE            |
 | 2.11.0.1        | 04t8c000000vGd1AAE            |
 | 2.13.0.1        | 04t8c000000vGiWAAU            |
+| 2.14.0.1        | 04t8c000000vGjeAAE            |
+
 </details>
 
 <details><summary><h2>fflib</h2></summary>
@@ -64,6 +66,7 @@
 | 1.30.0.1        | 04t8c000000vGSIAA2            |
 | 1.31.0.1        | 04t8c000000vGUxAAM            |
 | 1.32.0.1        | 04t8c000000vGXhAAM            |
+| 1.33.0.1        | 04t8c000000vGYQAA2            |
 
 </details>
 
@@ -92,6 +95,7 @@
 | 1.21.0.1        | 04t8c000000vGcDAAU            |
 | 1.22.0.1        | 04t8c000000vGdQAAU            |
 | 1.23.0.1        | 04t8c000000vGivAAE            |
+| 1.24.0.1        | 04t8c000000vGk3AAE            |
 
 </details>
 
@@ -123,6 +127,7 @@
 | 1.25.0.1        | 04t8c000000vGc8AAE            |
 | 1.26.0.1        | 04t8c000000vGdLAAU            |
 | 1.27.0.1        | 04t8c000000vGiqAAE            |
+| 1.28.0-1        | 04t8c000000vGjyAAE            |
 
 </details>
 
@@ -151,6 +156,7 @@
 | 1.18.0.1        | 04t8c000000vGc3AAE            |
 | 1.19.0.1        | 04t8c000000vGdGAAU            |
 | 1.20.0.1        | 04t8c000000vGilAAE            |
+| 1.21.0.1        | 04t8c000000vGjtAAE            |
 
 </details>
 
@@ -182,6 +188,7 @@
 | 1.25.0.1        | 04t8c000000vGbyAAE            |
 | 1.26.0.1        | 04t8c000000vGdBAAU            |
 | 1.27.0.1        | 04t8c000000vGigAAE            |
+| 1.28.0.1        | 04t8c000000vGjoAAE            |
 
 </details>
 
@@ -200,6 +207,7 @@
 | 2.8.0.1         | 04t8c000000vGbtAAE            |
 | 2.9.0.1         | 04t8c000000vGd6AAE            |
 | 2.10.0.1        | 04t8c000000vGibAAE            |
+| 2.11.0.1        | 04t8c000000vGjjAAE            |
 
 </details>
 
@@ -231,5 +239,6 @@
 | 1.23.0.1        | 04t8c000000vGcIAAU            |
 | 1.24.0.1        | 04t8c000000vGdVAAU            |
 | 1.25.0.1        | 04t8c000000vGj0AAE            |
+| 1.26.0.1        | 04t8c000000vGk8AAE            |
 
 </details>
