@@ -1,3 +1,5 @@
+This page displays previously released package versions. For the most recently released package versions, consult the [sfdx-project.json](https://github.com/RecommendedBadges/RecommendedBadges/blob/main/sfdx-project.json) file in the main branch of the repository.
+
 <details><summary><h2>Core</h2></summary>
 
 | Package Version | Subscriber Package Version Id |
@@ -14,6 +16,7 @@
 | 2.11.0.1        | 04t8c000000vGd1AAE            |
 | 2.13.0.1        | 04t8c000000vGiWAAU            |
 | 2.14.0.1        | 04t8c000000vGjeAAE            |
+| 2.16.0.1        | 04t8c000000vGlBAAU            |
 
 </details>
 
@@ -67,6 +70,7 @@
 | 1.31.0.1        | 04t8c000000vGUxAAM            |
 | 1.32.0.1        | 04t8c000000vGXhAAM            |
 | 1.33.0.1        | 04t8c000000vGYQAA2            |
+| 1.34.0.1        | 04t8c000000vGl6AAE            |
 
 </details>
 
@@ -96,6 +100,7 @@
 | 1.22.0.1        | 04t8c000000vGdQAAU            |
 | 1.23.0.1        | 04t8c000000vGivAAE            |
 | 1.24.0.1        | 04t8c000000vGk3AAE            |
+| 1.25.0.1        | 04t8c000000vGlaAAE            |
 
 </details>
 
@@ -127,7 +132,8 @@
 | 1.25.0.1        | 04t8c000000vGc8AAE            |
 | 1.26.0.1        | 04t8c000000vGdLAAU            |
 | 1.27.0.1        | 04t8c000000vGiqAAE            |
-| 1.28.0-1        | 04t8c000000vGjyAAE            |
+| 1.28.0.1        | 04t8c000000vGjyAAE            |
+| 1.29.0.1        | 04t8c000000vGlVAAU            |
 
 </details>
 
@@ -157,38 +163,7 @@
 | 1.19.0.1        | 04t8c000000vGdGAAU            |
 | 1.20.0.1        | 04t8c000000vGilAAE            |
 | 1.21.0.1        | 04t8c000000vGjtAAE            |
-
-</details>
-
-<details><summary><h2>StorageManagement</h2></summary>
-
-| Package Version | Subscriber Package Version Id |
-| --------------- | ----------------------------- |
-| 1.0.0.1         | 04t8c000000ZwKTAA0            |
-| 1.1.0.0         | 04t8c000001ItbRAAS            |
-| 1.5.0.1         | 04t8c000001Itn3AAC            |
-| 1.6.0.1         | 04t8c000001ItnwAAC            |
-| 1.7.0.1         | 04t8c000001ItpOAAS            |
-| 1.8.0.1         | 04t8c000001ItzPAAS            |
-| 1.9.0.1         | 04t8c000001Iuf8AAC            |
-| 1.10.0.1        | 04t8c000001IvAFAA0            |
-| 1.11.0.1        | 04t8c000001IvOrAAK            |
-| 1.12.0.1        | 04t8c000001IvdcAAC            |
-| 1.14.0.1        | 04t8c000001IvqDAAS            |
-| 1.15.0.1        | 04t8c000000qYOMAA2            |
-| 1.16.0.1        | 04t8c000000vG2oAAE            |
-| 1.17.0.2        | 04t8c000000vG7AAAU            |
-| 1.18.0.1        | 04t8c000000vG88AAE            |
-| 1.19.0.1        | 04t8c000000vGAJAA2            |
-| 1.20.0.1        | 04t8c000000vGDDAA2            |
-| 1.21.0.1        | 04t8c000000vGH0AAM            |
-| 1.22.0.1        | 04t8c000000vGSXAA2            |
-| 1.23.0.1        | 04t8c000000vGVCAA2            |
-| 1.24.0.1        | 04t8c000000vGY1AAM            |
-| 1.25.0.1        | 04t8c000000vGbyAAE            |
-| 1.26.0.1        | 04t8c000000vGdBAAU            |
-| 1.27.0.1        | 04t8c000000vGigAAE            |
-| 1.28.0.1        | 04t8c000000vGjoAAE            |
+| 1.22.0.1        | 04t8c000000vGlQAAU            |
 
 </details>
 
@@ -208,6 +183,7 @@
 | 2.9.0.1         | 04t8c000000vGd6AAE            |
 | 2.10.0.1        | 04t8c000000vGibAAE            |
 | 2.11.0.1        | 04t8c000000vGjjAAE            |
+| 2.13.0.1        | 04t8c000000vGlGAAU            |
 
 </details>
 
@@ -240,5 +216,6 @@
 | 1.24.0.1        | 04t8c000000vGdVAAU            |
 | 1.25.0.1        | 04t8c000000vGj0AAE            |
 | 1.26.0.1        | 04t8c000000vGk8AAE            |
+| 1.27.0.1        | 04t8c000000vGlfAAE            |
 
 </details>

@@ -13,7 +13,7 @@
 
 <details>
     <summary>
-        <a href="https://github.com/RecommendedBadges/RecommendedBadges/wiki/Released-Package-Versions">Released Package Versions</a>
+        <a href="https://github.com/RecommendedBadges/RecommendedBadges/wiki/Previously-Released-Package-Versions">Previously Released Package Versions</a>
     </summary>
 
 - [Core](https://github.com/RecommendedBadges/RecommendedBadges/wiki/Released-Package-Versions#core)
