@@ -18,6 +18,7 @@ This page displays previously released package versions. For the most recently r
 | 2.14.0.1        | 04t8c000000vGjeAAE            |
 | 2.16.0.1        | 04t8c000000vGlBAAU            |
 | 2.18.0.1        | 04t8c000000vGqaAAE            |
+| 2.19.0.1        | 04t8c000000vGtKAAU            |
 
 </details>
 
@@ -44,6 +45,7 @@ This page displays previously released package versions. For the most recently r
 | 1.7.0.1         | 04t8c000000vG2UAAU            |
 | 1.8.0.1         | 04t8c000000vG7oAAE            |
 | 1.9.0.1         | 04t8c000000vGXmAAM            |
+| 1.10.0.1        | 04t8c000000vGbjAAE            |
 
 </details>
 
@@ -73,6 +75,7 @@ This page displays previously released package versions. For the most recently r
 | 1.33.0.1        | 04t8c000000vGYQAA2            |
 | 1.34.0.1        | 04t8c000000vGl6AAE            |
 | 1.36.0.1        | 04t8c000000vGqVAAU            |
+| 1.37.0.1        | 04t8c000000vGtFAAU            |
 
 </details>
 
@@ -104,8 +107,18 @@ This page displays previously released package versions. For the most recently r
 | 1.24.0.1        | 04t8c000000vGk3AAE            |
 | 1.25.0.1        | 04t8c000000vGlaAAE            |
 | 1.26.0.1        | 04t8c000000vGquAAE            |
+| 1.27.0.1        | 04t8c000000vGtyAAE            |
 
 </details>
+
+<details><summary><h2>RecommendedArticles</h2></summary>
+
+| Package Version | Subscriber Package Version Id |
+| --------------- | ----------------------------- |
+| 1.1.0.2         | 04t8c000000vGtjAAE            |
+
+</details>
+
 
 <details><summary><h2>RecommendedBadgeMix</h2></summary>
 
@@ -138,6 +151,7 @@ This page displays previously released package versions. For the most recently r
 | 1.28.0.1        | 04t8c000000vGjyAAE            |
 | 1.29.0.1        | 04t8c000000vGlVAAU            |
 | 1.30.0.1        | 04t8c000000vGqpAAE            |
+| 1.31.0.1        | 04t8c000000vGttAAE            |
 
 </details>
 
@@ -169,6 +183,7 @@ This page displays previously released package versions. For the most recently r
 | 1.21.0.1        | 04t8c000000vGjtAAE            |
 | 1.22.0.1        | 04t8c000000vGlQAAU            |
 | 1.23.0.1        | 04t8c000000vGqkAAE            |
+| 1.24.0.1        | 04t8c000000vGtUAAU            |
 
 </details>
 
@@ -190,6 +205,7 @@ This page displays previously released package versions. For the most recently r
 | 2.11.0.1        | 04t8c000000vGjjAAE            |
 | 2.13.0.1        | 04t8c000000vGlGAAU            |
 | 2.14.0.1        | 04t8c000000vGqfAAE            |
+| 2.15.0.1        | 04t8c000000vGtPAAU            |
 
 </details>
 
@@ -224,5 +240,6 @@ This page displays previously released package versions. For the most recently r
 | 1.26.0.1        | 04t8c000000vGk8AAE            |
 | 1.27.0.1        | 04t8c000000vGlfAAE            |
 | 1.28.0.1        | 04t8c000000vGqzAAE            |
+| 1.29.0.1        | 04t8c000000vGu3AAE            |
 
 </details>
