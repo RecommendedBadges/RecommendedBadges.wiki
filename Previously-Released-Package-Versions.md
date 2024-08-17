@@ -113,6 +113,7 @@ This page displays previously released package versions. For the most recently r
 | 1.27.0.1        | 04t8c000000vGtyAAE            |
 | 1.28.0.1        | 04t8c000000vGvQAAU            |
 | 1.29.0.1        | 04t8c000000vGxRAAU            |
+| 1.30.0.1        | 04t8c000000vGyoAAE            |
 
 </details>
 
@@ -256,5 +257,6 @@ This page displays previously released package versions. For the most recently r
 | 1.29.0.1        | 04t8c000000vGu3AAE            |
 | 1.30.0.1        | 04t8c000000vGvVAAU            |
 | 1.31.0.1        | 04t8c000000vGxWAAU            |
+| 1.32.0.2        | 04t8c000000vGyyAAE            |
 
 </details>
