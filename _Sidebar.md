@@ -7,6 +7,8 @@
 
 </details>
 
+[Certificate Rotation](https://github.com/RecommendedBadges/RecommendedBadges/wiki/Certificate-Rotation)
+
 [Data Model & ERD](https://github.com/RecommendedBadges/RecommendedBadges/wiki/Data-Model-&-ERD)
 
 [FFLib Migration](https://github.com/RecommendedBadges/RecommendedBadges/wiki/FFLib-Migration)
